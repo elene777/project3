@@ -1,0 +1,35 @@
+body{
+    background-color:   hsl(212, 45%, 89%);
+}
+
+
+.dedadivi{
+    align-items: center;
+    margin-left: 750px;
+    background-color:  hsl(0, 0%, 100%);
+    width: 400px;
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 15px;
+    h1{
+        font-size: 25px;
+    }
+    img{
+        height: 200px;
+        border-radius: 10px;
+    }
+    
+}
+h1{
+    font-size: 25px;
+}
+img{
+    height: 350px;
+    border-radius: 10px;
+}
+
+p{
+    color: hsl(216, 15%, 48%);
+    
+}
